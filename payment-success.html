@@ -1,4 +1,3 @@
-
 <!doctype html>
 <html lang="en">
 <head>
@@ -316,8 +315,9 @@
 
       const expectedProduct = params.get("product");
 
+      // GlobalDev Hub replacement LIVE payment Worker.
       const worker =
-        "https://globaldev-payments.yakubusamuel966.workers.dev";
+        "https://globaldev-payments-v2.yakubusamuel966.workers.dev";
 
       const products = {
         "globaldev-professional-cv-resume-bundle": {
@@ -347,7 +347,6 @@
           return "Amount unavailable";
         }
 
-        // Paystack NGN amounts are commonly returned in kobo.
         const majorAmount =
           currency === "NGN" && numeric > 9999
             ? numeric / 100
